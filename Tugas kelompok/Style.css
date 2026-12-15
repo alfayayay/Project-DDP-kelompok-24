@@ -1,0 +1,70 @@
+/* ==========================================
+   TEMA UTAMA & LAYOUT APLIKASI
+   ========================================== */
+.stApp {
+    background-color: #0d3a67;
+    background-image:
+        linear-gradient(rgba(9, 36, 66, 0.78), rgba(9, 36, 66, 0.85)),
+        url("https://i.pinimg.com/736x/53/8d/9f/538d9f182f8a9202161bbb3c635f22d4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ==========================================
+   SIDEBAR & TOMBOL NAVIGASI MENU
+   ========================================== */
+[data-testid="stSidebar"] {
+    background-color: #1e293b;
+}
+
+[data-testid="stSidebar"] * {
+    color: #f8fafc;
+}
+
+/* Tombol menu standar (secondary) di sidebar */
+[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    text-align: left;
+    justify-content: flex-start;
+    background-color: #273549;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 0.6rem 0.9rem;
+    margin-bottom: 0.35rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+/* Efek hover tombol menu di sidebar */
+[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: #334155;
+    border-color: #64748b;
+    color: #ffffff;
+}
+
+/* Tombol menu yang sedang aktif (type="primary" di Python) */
+[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+    background-color: #c93b4b;
+    border-color: #c93b4b;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ==========================================
+   KOMPONEN KONTEN UTAMA
+   ========================================== */
+[data-testid="stMetric"] {
+    background-color: #1e293b;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+}
